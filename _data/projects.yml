@@ -58,6 +58,7 @@
     - title: "Multimodal recordings of everyday activities"
       period: "Quantitative Live-In-Lab · ongoing"
       image: /images/projects/qlila-kitchen.jpg
+      image_credit: "Urs Keßner and Renato Mio"
       description: "Leading multimodal recordings of activities of daily living in a fully sensorised apartment: EEG, 256-channel high-density EMG of both forearms, full-body motion capture with finger tracking, eye tracking and egocentric video in one synchronised stack, towards digital biomarkers and measuring how assistive devices change daily life."
       tags: ["EEG", "HD-EMG", "Motion capture", "Eye tracking", "Digital health"]
       links:

@@ -65,6 +65,42 @@ p, li, dt, dd, td, th { color: var(--text); }
 .greedy-nav .hidden-links:before { border-color: var(--border) transparent; }
 .greedy-nav .hidden-links a:hover { background: var(--accent-soft); color: var(--accent); }
 
+/* Tabs that do not fit beside the site title wrap onto a second row instead of
+   hiding behind a menu button. The greedy-nav script still decides which tabs
+   move; this only changes how the overflow list is shown. The right padding
+   keeps tabs clear of the dark-mode toggle. */
+#site-nav { padding-right: 3rem; }
+#site-nav > button { display: none !important; }
+.greedy-nav .hidden-links,
+.greedy-nav .hidden-links.hidden {
+  display: flex !important;
+  visibility: visible !important;
+  flex-wrap: wrap;
+  column-gap: 0.85rem;
+  position: static;
+  margin: 0 -3rem 0 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.greedy-nav .hidden-links:empty { display: none !important; }
+.greedy-nav .hidden-links:before,
+.greedy-nav .hidden-links:after { display: none; }
+.greedy-nav .hidden-links li { border: 0; }
+.greedy-nav .hidden-links a { margin: 0; padding: 0.35rem 0; font-size: 1em; }
+.greedy-nav .hidden-links a:hover { background: transparent; }
+/* The theme fixes the masthead at 70px. Whenever tabs wrap to a second row it
+   has to grow, so it then scrolls with the page instead of staying pinned.
+   The media query covers phones in browsers without :has(). */
+.masthead:has(.hidden-links:not(:empty)) { position: relative; height: auto; }
+body:has(.masthead .hidden-links:not(:empty)) { padding-top: 0; }
+@media (max-width: 768px) {
+  .masthead { position: relative; height: auto; }
+  body { padding-top: 0; }
+}
+
 /* Dark-mode toggle button ---------------------------------------------------- */
 .theme-toggle {
   position: absolute;
@@ -87,7 +123,7 @@ p, li, dt, dd, td, th { color: var(--text); }
   transition: all 0.2s ease-in-out;
 }
 .theme-toggle:hover { color: var(--accent); border-color: var(--accent); }
-@media (max-width: 600px) { .theme-toggle { right: 3.2em; } }
+@media (max-width: 768px) { .theme-toggle { top: 0.85em; transform: none; } }
 
 /* Sidebar / author profile --------------------------------------------------- */
 .sidebar .author__name { font-family: var(--font-serif); font-weight: 500; }
@@ -103,12 +139,29 @@ p, li, dt, dd, td, th { color: var(--text); }
 }
 .sidebar .author__urls li.author__desktop i { flex-shrink: 0; }
 
-/* On desktop the author links sit transparently in the sidebar (no box).
-   Only the collapsed mobile pop-up needs a surface + border. */
+/* On phones and tablets the theme hides the author links behind a "Follow"
+   button. Show them directly instead, as a wrapped row under the name. The
+   !important beats the inline display style the theme's script sets. */
 @media (max-width: 924px) {
-  .author__urls { background: var(--surface); border-color: var(--border); }
-  .author__urls:after { border-color: var(--surface) transparent; }
-  .author__urls:before { border-color: var(--border) transparent; }
+  .author__urls-wrapper { display: block; margin-top: 0.7em; }
+  .author__urls-wrapper button { display: none; }
+  .author__urls,
+  .author__urls.social-icons { display: flex !important; }
+  .author__urls {
+    flex-wrap: wrap;
+    gap: 0.15em 1.1em;
+    position: static;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    box-shadow: none;
+    z-index: auto;
+  }
+  .author__urls:before,
+  .author__urls:after { display: none; }
+  .author__urls a { margin: 0; font-size: 0.8em; }
+  .sidebar .author__urls li.author__desktop { flex-basis: 100%; font-size: 0.8em; }
 }
 
 /* Content polish ------------------------------------------------------------- */

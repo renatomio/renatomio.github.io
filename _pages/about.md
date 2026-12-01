@@ -46,6 +46,7 @@ Feel free to explore my [Publications](../publications/) and [Projects](../proje
 
 ## Latest News
 
+- **09/2026** Spent a **week teaching in person** at **[Kutaisi International University](https://www.kiu.edu.ge/eng/program/detailed/568/Academic-Personnel)** in Georgia, meeting the students and the campus.
 - **08/2026** Our lab was featured in a **Sat.1 Bayern documentary on human augmentation** ([watch from 15:30](https://youtu.be/JX8d6QVSj7o?t=930)), showing our work on an extra robotic finger.
 - **06/2026** Participated in the **[Cleveland NeuroDesign Entrepreneurs Workshop](https://www.clevelandneurodesign.com/)** in Munich, and learned a powerful framework for translating neurotechnology into real-world impact, from identifying needs to evaluating solutions through the lenses of technical feasibility, IP, regulation, reimbursement, and business viability. See my [LinkedIn post](https://lnkd.in/p/esMhSURz) about it.
 - **06/2026** Participated in the [4th Bio-inspired Deep Learning Workshop](https://mfeggl.github.io/workshop/2026/01/01/bio-inspired-deep-learning-workshop-2026.html) in Guntersblum. My team and I focused on bio-inspired neural coding, exploring oscillatory neural dynamics for adaptive phase encoding and evaluating the approach on a speech classification task. See my [LinkedIn post](https://lnkd.in/p/e2JmT47j) about it.
