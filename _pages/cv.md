@@ -9,7 +9,13 @@ redirect_from:
 ---
 
 {% include base_path %}
+{% capture cv_pdf %}{{ base_path }}/files/CV/CV_RenatoMio.pdf?v={{ site.time | date: "%Y%m%d%H%M" }}{% endcapture %}
 
-You can view my CV below or [download it here](https://drive.google.com/file/d/1P8U4HI3Uj0GG_AqYm3Xp3g0Nr1cWF9N7/view?usp=sharing).  
+<div class="cv-actions">
+  <a class="cv-btn cv-btn--primary" href="{{ cv_pdf }}" download><i class="fas fa-download" aria-hidden="true"></i> Download CV (PDF)</a>
+  <a class="cv-btn" href="{{ cv_pdf }}" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i> Open in a new tab</a>
+</div>
 
-<iframe src="https://drive.google.com/file/d/1P8U4HI3Uj0GG_AqYm3Xp3g0Nr1cWF9N7/preview" width="960" height="720" allow="autoplay"></iframe>
+<div class="cv-embed">
+  <iframe src="{{ cv_pdf }}#view=FitH" title="Curriculum Vitae of Renato Mio (PDF)" loading="lazy"></iframe>
+</div>

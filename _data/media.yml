@@ -1,6 +1,9 @@
 # Outlets for the "Media coverage" strip on the homepage.
 # The strip is sorted by `date` (newest first) automatically, so you can add
 # entries anywhere. Each needs a name, url and date (YYYY-MM-DD).
+- name: "SAT.1"
+  date: 2026-08-15
+  url: "https://youtu.be/JX8d6QVSj7o?t=930"
 - name: "Kurier"
   date: 2026-01-15
   url: "https://www.kurier.de/inhalt.an-bayreuther-uni-ki-rechnet-an-der-mensa-die-essen-aus.9a64171f-0ad6-481a-9eb8-6f016e88c68f.html"
@@ -13,9 +16,6 @@
 - name: "Die Zeit"
   date: 2023-12-03
   url: "https://www.zeit.de/news/2023-12/03/wohnungen-als-ki-labor-forschung-zu-menschlichem-verhalten"
-- name: "SAT.1"
-  date: 2023-12-03
-  url: "https://www.sat1.de/serien/1730-sat1-bayern/videos/ki-projekt-in-kulmbach-erstes-live-in-lab-gestartet-v_1ajkphrp575f"
 - name: "El Peruano"
   date: 2023-09-01
   url: "https://www.elperuano.pe/noticia/223247-invento-peruano-es-premiado-en-corea"

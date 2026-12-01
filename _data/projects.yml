@@ -1,42 +1,40 @@
 # Research projects, grouped by theme, rendered as cards on /projects/.
 #
-# To add an image to a card later: drop the file in images/projects/ and set
+# To add an image to a card: drop the file in images/projects/ and set
 #   image: /images/projects/my-file.jpg
 # Landscape works best (it is cropped to a 16:9 frame, centred). Leave `image`
-# empty to show the subtle accent header with the icon instead.
-# `icon` is any Font Awesome solid name (https://fontawesome.com/search?s=solid).
-# `type` on a link controls its icon: omit for a paper, or use code / video.
+# empty to show a thin accent strip instead.
+# Diagrams look better uncropped: add `image_fit: contain` to show the whole image.
+# `image_credit` adds a small source line under the card (use it for paper figures).
+# `type` on a link controls its icon: omit for a paper, or use code / video / web.
 
 - theme: "Human augmentation & EMG"
   projects:
-    - title: "Motor-learning control for supernumerary degrees of freedom"
+    - title: "Transferable motor-unit representations for neural interfaces"
       period: "PhD project · 2022 – present"
-      icon: "fa-wave-square"
-      image:
-      description: "Non-invasive neural interfaces for human augmentation: high-density surface EMG is decomposed into individual motoneuron signals, adding controllable dimensions without disrupting natural motor control."
-      tags: ["HD-EMG", "Motor unit decomposition", "Time-series regression"]
+      image: /images/projects/mu-force-pipeline.jpg
+      image_fit: contain
+      description: "Decoding the neural drive from high-density surface EMG at the level of individual motor units, and learning representations of motor-unit population activity that transfer across people, muscles and recording setups, so that finger force can be decoded for a new user without per-user calibration."
+      tags: ["HD-EMG", "Motor unit decomposition", "Representation learning", "Force decoding"]
       links:
         - label: "Finger force prediction (NER 2025)"
-          url: "https://cmsfiles.s3.amazonaws.com/ner2025/proceedings/61569_CFP25CNE-ART/pdfs/0001194.pdf"
+          url: "https://ieeexplore.ieee.org/document/11589004"
         - label: "Motor unit tracking (NER 2025)"
-          url: "https://cmsfiles.s3.amazonaws.com/ner2025/proceedings/61569_CFP25CNE-ART/pdfs/0000634.pdf"
+          url: "https://ieeexplore.ieee.org/document/11589184"
         - label: "MU decomposition, intrinsic hand muscles"
           url: "https://link.springer.com/chapter/10.1007/978-3-031-85000-4_25"
-        - label: "Piano with a robotic third thumb (Sci. Reports)"
-          url: "https://www.nature.com/articles/s41598-021-00376-6"
     - title: "Prediction of human ability for supernumerary control"
       period: "MSc project · 2019"
-      icon: "fa-hand"
-      image:
+      image: /images/projects/2020/02/sr3tsystem.png
+      image_fit: contain
       description: "How motor-skill proficiency influences the ability to control a supernumerary robotic finger while playing the piano, measured through hand, foot and piano dexterity experiments."
       tags: ["Human augmentation", "Motor skills", "Supernumerary robotics"]
       links:
-        - label: "Scientific Reports"
+        - label: "Piano with a robotic third thumb (Sci. Reports)"
           url: "https://www.nature.com/articles/s41598-021-00376-6"
     - title: "Body-powered supernumerary robotic finger (bpSRF)"
       period: ""
-      icon: "fa-gears"
-      image:
+      image: /images/projects/bpsrf-donning.jpg
       description: "A lightweight extra finger that enhances grasping using only wrist movement — no electronic components, relying purely on body-powered mechanisms."
       tags: ["Assistive robotics", "Supernumerary limbs", "Grasping"]
       links:
@@ -47,20 +45,36 @@
           type: "code"
     - title: "Supernumerary fingers for cylindrical and pinch grasps"
       period: "2022 – present"
-      icon: "fa-hand-scissors"
-      image:
+      image: /images/projects/srf-grasps.jpg
+      image_credit: "Fig. 1 of the BioSMART 2023 paper, © 2023 IEEE"
       description: "A wearable device with two extra robotic fingers supporting power and precision grasps for users with motor impairments, using intuitive wrist-based control."
       tags: ["Assistive robotics", "Supernumerary limbs", "Grasping"]
       links:
         - label: "IEEE BioSMART 2023"
           url: "https://ieeexplore.ieee.org/document/10162114"
 
+- theme: "Digital health & multimodal sensing"
+  projects:
+    - title: "Multimodal recordings of everyday activities"
+      period: "Quantitative Live-In-Lab · ongoing"
+      image: /images/projects/qlila-kitchen.jpg
+      description: "Leading multimodal recordings of activities of daily living in a fully sensorised apartment: EEG, 256-channel high-density EMG of both forearms, full-body motion capture with finger tracking, eye tracking and egocentric video in one synchronised stack, towards digital biomarkers and measuring how assistive devices change daily life."
+      tags: ["EEG", "HD-EMG", "Motion capture", "Eye tracking", "Digital health"]
+      links:
+        - label: "Quantitative Live-In-Lab"
+          url: "https://www.digital-health.uni-bayreuth.de/en/research/live-in-lab/index.html"
+          type: "web"
+        - label: "Die Zeit coverage (2023)"
+          url: "https://www.zeit.de/news/2023-12/03/wohnungen-als-ki-labor-forschung-zu-menschlichem-verhalten"
+          type: "web"
+
 - theme: "Upper-limb prostheses"
   projects:
     - title: "Transhumeral arm prosthesis with haptic feedback"
       period: "2021 – 2022"
-      icon: "fa-robot"
-      image:
+      image: /images/news/2021/02/conceptualdesignprosthesis.jpg
+      image_fit: contain
+      image_credit: "Concept by Grace Valdivia"
       description: "A transhumeral arm prosthesis controlled via EEG, EMG and motion sensing, with non-invasive haptic feedback for real-time interaction."
       tags: ["Arm prosthesis", "BCI", "EMG/EEG", "Haptic feedback", "3D printing"]
       links:
@@ -68,8 +82,9 @@
           url: "https://ieeexplore.ieee.org/document/8567479/"
     - title: "Low-cost prosthetic tool for handlebar-driven vehicles"
       period: ""
-      icon: "fa-bicycle"
-      image:
+      image: /images/projects/handlebar-tool.jpg
+      image_fit: contain
+      image_credit: "Fig. 1 of the BioRob 2024 paper, © 2024 IEEE"
       description: "A low-cost upper-limb prosthesis optimised for riding bicycles and motorcycles."
       tags: ["Prosthetics", "Mobility", "Transportation"]
       links:
@@ -77,8 +92,8 @@
           url: "https://ieeexplore.ieee.org/document/10719816"
     - title: "LAT Bionics — low-cost custom hand prostheses"
       period: "2017 – present"
-      icon: "fa-hand-holding-heart"
-      image:
+      image: /images/projects/2020/02/1-d1m-hand.png
+      image_fit: contain
       description: "A social startup providing low-cost, custom hand prostheses in Peru using 3D scanning, CAD and 3D printing."
       tags: ["Hand prostheses", "Digital fabrication", "Social impact"]
       links:
@@ -87,20 +102,20 @@
           type: "video"
     - title: "Myoelectric upper-limb prosthesis with force control"
       period: "2016 – 2017"
-      icon: "fa-microchip"
-      image:
+      image: /images/projects/powered-hand.jpg
+      image_credit: "From the ICCAR 2017 paper, © 2017 IEEE"
       description: "A myoelectric prosthetic hand capable of fine force control and haptic feedback."
       tags: ["Prosthetics", "Robotics", "Haptics", "EMG", "3D printing"]
       links:
         - label: "Powered 3D-printed prosthetic hand"
-          url: "https://ieeexplore.ieee.org/document/7942737"
+          url: "https://ieeexplore.ieee.org/document/7942665"
 
 - theme: "Rehabilitation robotics"
   projects:
     - title: "Soft robotic device for muscle rehabilitation"
       period: ""
-      icon: "fa-heart-pulse"
-      image:
+      image: /images/projects/soft-device.jpg
+      image_credit: "Fig. 1 of the EMBC 2024 modelling paper, © 2024 IEEE"
       description: "Design, modelling, simulation and experimental validation of a soft, cuff-like device for enhancing blood flow and aiding muscle rehabilitation."
       tags: ["Soft robotics", "Rehabilitation", "Muscle stimulation"]
       links:
@@ -112,8 +127,7 @@
           url: "https://ieeexplore.ieee.org/document/10782886"
     - title: "Lower-limb exoskeleton for gait rehabilitation"
       period: "2015 – 2016"
-      icon: "fa-person-walking"
-      image:
+      image: /images/projects/exoskeleton.jpg
       description: "A robotic exoskeleton for gait training and rehabilitation, with motion capture, torque control and gait-pattern simulation."
       tags: ["Exoskeletons", "Gait therapy", "Robotics", "MATLAB"]
       links:

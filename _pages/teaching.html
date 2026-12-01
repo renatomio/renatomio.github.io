@@ -1,12 +1,40 @@
 ---
-layout: archive
+layout: single
 title: "Teaching"
 permalink: /teaching/
 author_profile: true
 ---
 
 {% include base_path %}
+{% assign t = site.data.teaching %}
 
-{% for post in site.teaching reversed %}
-  {% include archive-single.html %}
-{% endfor %}
+<h2 class="proj-theme">Courses</h2>
+<div class="proj-grid">
+  {% for inst in t.courses %}
+    <article class="proj-card teach-card">
+      <div class="proj-card__accent"></div>
+      <div class="proj-card__body">
+        <h3 class="proj-card__title">{% if inst.url %}<a href="{{ inst.url }}">{{ inst.institution }}</a>{% else %}{{ inst.institution }}{% endif %}</h3>
+        {% if inst.period and inst.period != "" %}<p class="proj-card__period">{{ inst.period }}</p>{% endif %}
+        <p class="teach-card__role">{{ inst.role }}</p>
+        <ul class="teach-list">
+          {% for course in inst.items %}<li>{{ course }}</li>{% endfor %}
+        </ul>
+      </div>
+    </article>
+  {% endfor %}
+</div>
+
+<h2 class="proj-theme">Thesis supervision</h2>
+<ul class="teach-people">
+  {% for s in t.supervision %}
+    <li><strong>{{ s.name }}</strong>{% if s.level and s.level != "" %} ({{ s.level }}, {{ s.year }}){% else %} ({{ s.year }}){% endif %}, on {{ s.topic }}{% if s.outputs %}: {% for o in s.outputs %}<a href="{{ o.url }}">{{ o.label }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}{% endif %}.</li>
+  {% endfor %}
+</ul>
+
+<h2 class="proj-theme">Mentoring of international students</h2>
+<ul class="teach-people">
+  {% for m in t.mentoring %}
+    <li><strong>{{ m.name }}</strong>, {{ m.detail }}.</li>
+  {% endfor %}
+</ul>

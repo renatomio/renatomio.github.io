@@ -14,3 +14,14 @@ package-lock.json
 
 # Local editor/preview tooling (not needed on GitHub Pages)
 .claude/launch.json
+
+# macOS Finder metadata
+.DS_Store
+
+# CV LaTeX sources and the 2-page application CV stay local; only the full CV PDF is published
+files/CV/*.tex
+files/CV/figures/
+files/CV/*2page*.pdf
+files/CV/*.aux
+files/CV/*.log
+files/CV/*.out

@@ -9,6 +9,8 @@ class: justify-text
 
 # News Archive
 
+- **08/2026** Our lab was featured in a **Sat.1 Bayern documentary on human augmentation**: [watch from 15:30](https://youtu.be/JX8d6QVSj7o?t=930), where we showed the lab's past work on robotic augmentation with an [extra finger](https://www.nature.com/articles/s41598-021-00376-6).
+
 - **06/2026** Participated in the **[Cleveland NeuroDesign Entrepreneurs Workshop](https://www.clevelandneurodesign.com/)** in Munich, and learned a powerful framework for translating neurotechnology into real-world impact, from identifying unmet needs to systematically evaluating solutions through the lenses of technical feasibility, IP, regulation, reimbursement, and business viability. It was an excellent opportunity to collaborate with clinicians, engineers, entrepreneurs, and investors. See my [LinkedIn post](https://lnkd.in/p/esMhSURz) about it.
 
 - **06/2026** Participated in the [4th Bio-inspired Deep Learning Workshop](https://mfeggl.github.io/workshop/2026/01/01/bio-inspired-deep-learning-workshop-2026.html) in Guntersblum. My team and I focused on bio-inspired neural coding, exploring oscillatory neural dynamics for adaptive phase encoding and evaluating the approach on a speech classification task using spiking neural networks. The workshop provided valuable interdisciplinary exchange across neuroscience, AI, physics, and engineering. See my [LinkedIn post](https://lnkd.in/p/e2JmT47j) about it.
@@ -16,6 +18,8 @@ class: justify-text
 - **04/2026** Together with my PI, Prof. Aldo Faisal, we were awarded the **[AcrossEU Seed Funding](https://acrosseu.unicaen.fr/acrosseu-seed-funding/)** for a project on **neural interfacing for controlling a supernumerary robotic finger**. Looking forward to exploring new approaches in neurotech for human augmentation.
 
 - **04/2026** The **[Bayreuth AI Association e.V.](https://www.ai-association.uni-bayreuth.de/en/index.html)** is now officially a registered non-profit (_eingetragener Verein_)! I’m honoured to have been appointed **Vice President** and excited to continue building a community around **AI and machine learning in Bayreuth** through hands-on projects, skill-sharing sessions, and collaborations between students, academia, and industry.
+
+- **03/2026** Started as a **part-time lecturer** in the MSc **Embedded Computing Systems** at **[Kutaisi International University (KIU)](https://www.kiu.edu.ge/eng/program/detailed/568/Academic-Personnel)**, Georgia, teaching **Robotics** and **Electronics** (Electronic Design Automation and VLSI).
 
 - **01/2026** Winners of the _Ideenwettbewerb 2025/2026_! **_MetricMeals_**, an **applied AI** project of the [AI Association](https://www.ai-association.uni-bayreuth.de/en/index.html) aimed at reducing food waste, won the Pitch Competition organised by the [Institute for Entrepreneurship](https://www.iei.uni-bayreuth.de/de/index.html). I’m very glad to have contributed on the ML architecture and technical side of the project, and truly proud of what we achieved together as a group. See the [LinkedIn post by the Institute](https://www.linkedin.com/posts/iei-uni-bayreuth_ieiabrunibayreuth-ieiabrbayreuth-riaabrbayreuth-activity-7417886242563997696-kbYt?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAy978kBv4-_Wn8aDzgxnzacnoOfak_i7dE).
 

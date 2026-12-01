@@ -219,14 +219,8 @@ pre {
   flex-direction: column;
 }
 .proj-card__accent {
-  height: 44px;
-  display: flex;
-  align-items: center;
-  padding: 0 16px;
-  background: var(--accent-soft);
-  color: var(--accent);
-  font-size: 1.15rem;
-  border-bottom: 1px solid var(--border);
+  height: 5px;
+  background: var(--accent);
 }
 .proj-card__cover {
   aspect-ratio: 16 / 9;
@@ -298,3 +292,68 @@ pre {
   transition: all 0.2s ease-in-out;
 }
 .media-strip .media-pill:hover { color: var(--accent); border-color: var(--accent); }
+
+/* CV page: self-hosted PDF ---------------------------------------------------- */
+.cv-actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 16px; }
+.page__content .cv-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.85em;
+  padding: 8px 14px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--text);
+  text-decoration: none;
+}
+.page__content .cv-btn:hover { border-color: var(--accent); color: var(--accent); }
+.page__content .cv-btn--primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.page__content .cv-btn--primary:hover { color: #fff; opacity: 0.9; }
+[data-theme="dark"] .page__content .cv-btn--primary,
+[data-theme="dark"] .page__content .cv-btn--primary:hover { color: #0a1722; }
+.cv-embed iframe {
+  display: block;
+  width: 100%;
+  height: 85vh;
+  min-height: 640px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: #fff;
+}
+/* Phones and tablets cannot scroll an embedded PDF; the buttons above cover them. */
+@media (max-width: 768px), (hover: none) { .cv-embed { display: none; } }
+
+/* Homepage research figures --------------------------------------------------- */
+.page__content figure.home-fig { display: block; margin: 0.4em 0 1.4em; }
+.home-fig img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0;
+  padding: 10px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+.home-fig figcaption {
+  width: 100%;
+  margin-top: 6px;
+  font-size: 0.8em;
+  line-height: 1.45;
+  text-align: left;
+  color: var(--muted);
+}
+
+/* Project cards: uncropped diagrams ------------------------------------------- */
+.proj-card__cover--contain { background: #fff; }
+.proj-card__cover--contain img { object-fit: contain; padding: 8px; }
+.proj-card__credit { margin: 10px 0 0; font-size: 0.56em; line-height: 1.35; color: var(--muted); }
+
+/* Teaching page ---------------------------------------------------------------- */
+.teach-card .proj-card__title a { color: var(--text); text-decoration: none; }
+.teach-card .proj-card__title a:hover { color: var(--accent); }
+.teach-card__role { margin: 0 0 8px; font-size: 0.82em; line-height: 1.45; color: var(--muted); }
+.teach-list { margin: 0; padding-left: 1.1em; }
+.teach-list li { margin-bottom: 3px; font-size: 0.88em; }
+.teach-people { padding-left: 1.1em; }
+.teach-people li { margin-bottom: 7px; font-size: 0.9em; line-height: 1.55; }

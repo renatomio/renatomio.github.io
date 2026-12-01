@@ -15,11 +15,11 @@ redirect_from:
     {% for project in group.projects %}
       <article class="proj-card">
         {% if project.image %}
-          <div class="proj-card__cover">
+          <div class="proj-card__cover{% if project.image_fit == 'contain' %} proj-card__cover--contain{% endif %}">
             <img src="{% if project.image contains '://' %}{{ project.image }}{% else %}{{ project.image | prepend: base_path }}{% endif %}" alt="{{ project.title | escape }}" loading="lazy">
           </div>
         {% else %}
-          <div class="proj-card__accent"><i class="fas {{ project.icon | default: 'fa-diagram-project' }}" aria-hidden="true"></i></div>
+          <div class="proj-card__accent"></div>
         {% endif %}
         <div class="proj-card__body">
           <h3 class="proj-card__title">{{ project.title }}</h3>
@@ -36,11 +36,13 @@ redirect_from:
                 <a class="proj-link" href="{{ link.url }}">
                   {% if link.type == 'code' %}<i class="fab fa-github" aria-hidden="true"></i>
                   {% elsif link.type == 'video' %}<i class="fas fa-play" aria-hidden="true"></i>
+                  {% elsif link.type == 'web' %}<i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
                   {% else %}<i class="fas fa-file-lines" aria-hidden="true"></i>{% endif %}<span>{{ link.label }}</span>
                 </a>
               {% endfor %}
             </div>
           {% endif %}
+          {% if project.image and project.image_credit %}<p class="proj-card__credit">Image: {{ project.image_credit }}</p>{% endif %}
         </div>
       </article>
     {% endfor %}
